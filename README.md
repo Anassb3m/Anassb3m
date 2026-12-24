@@ -1,29 +1,46 @@
 # Anass Benameur
 
-**Full-stack developer · Software engineering student · Morocco**
+**Backend integration & product engineering**
+Business operations · Data systems · Morocco
 
-I build practical web applications and business software, with a focus on clear user experiences, structured data, APIs and dependable workflows.
+I build software that turns operational complexity into clear, dependable workflows: connecting systems, modeling business rules, and transforming raw information into usable data.
 
-**[Portfolio](https://anass.elevya.tech/)** · **[FreeWings demo](https://freewings.elevya.tech/)**
+[Portfolio & case studies](https://anass.elevya.tech/)
 
-## Selected work
+## Where I can help
 
-| Project | What it demonstrates |
+| Problem | Engineering work |
 | :--- | :--- |
-| **[FreeWings](https://github.com/Anassb3m/FreeWings)** | Travel discovery platform with a React frontend, Laravel REST API, PostgreSQL data model, search and role-specific workflows. |
-| **[Refrigeration Service Management](https://github.com/Anassb3m/Gestion-Entreprise-refrigeration-tech)** | Laravel application modeling field-service operations: intervention planning, technician tasks, stock records and commercial documents. |
+| Fragile or incomplete backend | Laravel APIs, authorization, relational schemas, migrations and targeted repairs |
+| Systems that need to communicate | API integrations, payment workflows, callback validation, idempotency and reconciliation |
+| Manual operational processes | Field-service workflows, scheduling, stock movements, invoices and auditable business rules |
+| Unstructured or inconsistent data | Python extraction and normalization, SQL transformations, deduplication and data-quality checks |
+| Complex workflows that need a usable interface | React and TypeScript interfaces connected to structured APIs |
 
-## Engineering focus
+## Selected engineering work
 
-| Area | Technologies and practices |
-| :--- | :--- |
-| Backend & APIs | PHP, Laravel, REST APIs, relational data modeling |
-| Frontend | React, JavaScript, TypeScript, responsive interfaces |
-| Data & integration | Python, SQL, PostgreSQL, extraction and workflow automation |
-| Quality | Reproducible setup, validation, error handling, testing and documentation |
+### Field-service operations
+Laravel application for refrigeration service teams: interventions, work orders, technician roles, inventory movements, billing and document workflows. Includes organization-level access boundaries and a synthetic backup recovery drill.
 
-## Working together
+[Case study](https://anass.elevya.tech/work/field-service-operations/) · [Source](https://github.com/Anassb3m/Gestion-Entreprise-refrigeration-tech) · [Verified build and tests](https://github.com/Anassb3m/Gestion-Entreprise-refrigeration-tech/actions/runs/51477465006)
 
-I am interested in web application development, API integrations, software improvements and business workflow automation, especially well-defined projects where the result can be verified and made useful.
+### FreeWings
+Co-developed travel and discovery platform with a Laravel REST API, React/TypeScript frontend, PostgreSQL data model, multilingual catalog and booking flows. Includes CMI certification-mode payment callback validation, retry-safe booking logic and API response contracts.
 
-**Open to freelance and collaborative opportunities.** Explore my projects or reach me through [my portfolio](https://anass.elevya.tech/).
+[Case study](https://anass.elevya.tech/work/freewings/) · [Live demo](https://freewings.elevya.tech/) · [Source](https://github.com/Anassb3m/FreeWings) · [Verified build and tests](https://github.com/Anassb3m/FreeWings/actions/runs/51477360389)
+
+### Data systems and intelligence
+Selected work on collecting, normalizing, reconciling and presenting structured information. These case studies describe the systems and their evidence, not claims of commercial adoption or guaranteed accuracy.
+
+[ATS intelligence](https://anass.elevya.tech/work/ats-intelligence/) · [Signal intelligence](https://anass.elevya.tech/work/signal-intelligence/) · [Local-market intelligence](https://anass.elevya.tech/work/local-market-intelligence/)
+
+## Engineering standards
+
+- **Evidence over claims.** On 24 December 2026, the two reviewed public projects passed 202 PHP regression tests (1,594 assertions), three frontend contract tests, and locked-dependency builds in GitHub Actions. The links above point to those reproducible verification runs.
+- **Safety by design.** Validate inputs, isolate test data, handle failure paths, and keep credentials out of source and deployment examples.
+- **Maintainability.** Clear system boundaries, explicit business rules, repeatable setup instructions and focused regression tests.
+- **Honest scope.** A passing suite validates the tested configuration; production reliability, load capacity and live integrations require their own evidence.
+
+**Core tools:** PHP · Laravel · REST APIs · React · TypeScript · Python · SQL · PostgreSQL · Git · Linux
+
+I'm a software engineering student and developer based in Morocco, open to well-defined freelance backend, integration, data and product-engineering work. For a project inquiry or more detail, [explore my portfolio](https://anass.elevya.tech/).
